@@ -1,1 +1,6 @@
-# This is Python Project 
+# This is Python Project
+
+
+
+Holding assignments of the students
+
